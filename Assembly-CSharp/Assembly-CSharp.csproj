@@ -1,0 +1,461 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{1727041C-4B42-4A85-AFAC-F0C56F74A87E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BoplFixedMath</RootNamespace>
+    <AssemblyName>Assembly-CSharp</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Facepunch.Steamworks.Win64">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\Facepunch.Steamworks.Win64.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\System.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Core">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\System.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.InputSystem">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\Unity.InputSystem.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.Mathematics">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\Unity.Mathematics.dll</HintPath>
+    </Reference>
+    <Reference Include="Unity.TextMeshPro">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\Unity.TextMeshPro.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AnimationModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.AnimationModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.AudioModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.CoreModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.ParticleSystemModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.ParticleSystemModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.Physics2DModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.Physics2DModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.SpriteMaskModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.SpriteMaskModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.TextRenderingModule.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.UI">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="UnityEngine.VideoModule">
+      <HintPath>..\..\..\Program Files (x86)\Steam\steamapps\common\Bopl Battle\BoplBattle_Data\Managed\UnityEngine.VideoModule.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AABB.cs" />
+    <Compile Include="AABBXComparer.cs" />
+    <Compile Include="AABBXComparer_roundedRectOnly.cs" />
+    <Compile Include="AABBYComparer.cs" />
+    <Compile Include="AABBYComparer_roundedRectOnly.cs" />
+    <Compile Include="Ability.cs" />
+    <Compile Include="AbilityExitInfo.cs" />
+    <Compile Include="AbilityGrid.cs" />
+    <Compile Include="AbilityGridEntry.cs" />
+    <Compile Include="AbilityListFrame.cs" />
+    <Compile Include="AbilityMonoBehaviour.cs" />
+    <Compile Include="AbilityReadyIndicator.cs" />
+    <Compile Include="AbilitySelectCharacter.cs" />
+    <Compile Include="AbilitySelectCircle.cs" />
+    <Compile Include="AbilitySelectController.cs" />
+    <Compile Include="AbilitySelectWinner.cs" />
+    <Compile Include="AbilitySpawner.cs" />
+    <Compile Include="AchievementHandler.cs" />
+    <Compile Include="Ack.cs" />
+    <Compile Include="AirwaveCaster_DEBUG.cs" />
+    <Compile Include="AlphaFade.cs" />
+    <Compile Include="AnimateGround.cs" />
+    <Compile Include="AnimateIn.cs" />
+    <Compile Include="AnimateInOutUI.cs" />
+    <Compile Include="AnimateInUI.cs" />
+    <Compile Include="AnimatePlatformSize.cs" />
+    <Compile Include="AnimateRotation.cs" />
+    <Compile Include="AnimateScale.cs" />
+    <Compile Include="AnimateTransformUI.cs" />
+    <Compile Include="AnimateTransitionLoop.cs" />
+    <Compile Include="AnimateVelocity.cs" />
+    <Compile Include="AnimateWaveRing.cs" />
+    <Compile Include="Animation.cs" />
+    <Compile Include="Animation2D.cs" />
+    <Compile Include="Animation2DFrame.cs" />
+    <Compile Include="AnimationCurveFixed.cs" />
+    <Compile Include="AnimationData.cs" />
+    <Compile Include="AnimatorChild.cs" />
+    <Compile Include="AntiLockPlatform.cs" />
+    <Compile Include="Arrow.cs" />
+    <Compile Include="Attachable.cs" />
+    <Compile Include="AudioChanger.cs" />
+    <Compile Include="AudioManager.cs" />
+    <Compile Include="Beam.cs" />
+    <Compile Include="beamAfterEffect.cs" />
+    <Compile Include="BeamColorList.cs" />
+    <Compile Include="BeamEffect.cs" />
+    <Compile Include="BeamHitAnim.cs" />
+    <Compile Include="BeamObject.cs" />
+    <Compile Include="BeamState.cs" />
+    <Compile Include="BindInputAxisToButton.cs" />
+    <Compile Include="BlackHole.cs" />
+    <Compile Include="BlackHoleClap.cs" />
+    <Compile Include="BoplBody.cs" />
+    <Compile Include="Boulder.cs" />
+    <Compile Include="BounceBall.cs" />
+    <Compile Include="BowTransform.cs" />
+    <Compile Include="Box.cs" />
+    <Compile Include="ButtonWithChildTextColoring.cs" />
+    <Compile Include="CallOnHover.cs" />
+    <Compile Include="CanSelfDestruct.cs" />
+    <Compile Include="CastSpell.cs" />
+    <Compile Include="CauseOfDeath.cs" />
+    <Compile Include="CharacterSelectBox.cs" />
+    <Compile Include="CharacterSelectHandler.cs" />
+    <Compile Include="CharacterSelectHandler_online.cs" />
+    <Compile Include="CharacterStatsList.cs" />
+    <Compile Include="CharSelectClickToJoin.cs" />
+    <Compile Include="CharSelectMenu.cs" />
+    <Compile Include="ChecksumPacket.cs" />
+    <Compile Include="Circle.cs" />
+    <Compile Include="CircleBG.cs" />
+    <Compile Include="Client.cs" />
+    <Compile Include="CollisionInformation.cs" />
+    <Compile Include="CollisionManifold.cs" />
+    <Compile Include="ColorPool.cs" />
+    <Compile Include="ColourCharacter.cs" />
+    <Compile Include="CompositeBody.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="ControlPlatform.cs" />
+    <Compile Include="CSBox_online.cs" />
+    <Compile Include="CursorUpdater.cs" />
+    <Compile Include="DamagingProjectile.cs" />
+    <Compile Include="DarknessAura.cs" />
+    <Compile Include="Dash.cs" />
+    <Compile Include="DeathEffect2.cs" />
+    <Compile Include="destroyable.cs" />
+    <Compile Include="DestroyIfOutsideSceneBounds.cs" />
+    <Compile Include="DetPhysics.cs" />
+    <Compile Include="DeviceJoiner.cs" />
+    <Compile Include="Diagonal.cs" />
+    <Compile Include="DisableIfNotEnoughAbilitesAreEnabled.cs" />
+    <Compile Include="DisableIfNotHeld_deter.cs" />
+    <Compile Include="DiscordLink.cs" />
+    <Compile Include="DLC.cs" />
+    <Compile Include="DontDestroyOnLoad.cs" />
+    <Compile Include="DPhysicsBox.cs" />
+    <Compile Include="DPhysicsCircle.cs" />
+    <Compile Include="DPhysicsRoundedRect.cs" />
+    <Compile Include="Drill.cs" />
+    <Compile Include="DummyGameHandler.cs" />
+    <Compile Include="DuplicatePattern.cs" />
+    <Compile Include="DuplicatePlatformEffect.cs" />
+    <Compile Include="DynamicAbilityPickup.cs" />
+    <Compile Include="EasingFunction.cs" />
+    <Compile Include="EmptyPlayerIdHolder.cs" />
+    <Compile Include="ErrorHandlingTextDisconnect.cs" />
+    <Compile Include="ExitButton.cs" />
+    <Compile Include="ExitGameMenu.cs" />
+    <Compile Include="Explosion.cs" />
+    <Compile Include="Fireball.cs" />
+    <Compile Include="Fix.cs" />
+    <Compile Include="FixTransform.cs" />
+    <Compile Include="FlammableSmoke.cs" />
+    <Compile Include="FlippingTransform.cs" />
+    <Compile Include="FollowMainCamera.cs" />
+    <Compile Include="FollowTransform.cs" />
+    <Compile Include="ForceArrow.cs" />
+    <Compile Include="FullScreenQuad.cs" />
+    <Compile Include="GameLobby.cs" />
+    <Compile Include="GameModeSceneIndexPair.cs" />
+    <Compile Include="GameModeSelection.cs" />
+    <Compile Include="GameSession.cs" />
+    <Compile Include="GameSessionHandler.cs" />
+    <Compile Include="GameTime.cs" />
+    <Compile Include="Gravity.cs" />
+    <Compile Include="Grenade.cs" />
+    <Compile Include="GrenadeExplode.cs" />
+    <Compile Include="GrowOnStart.cs" />
+    <Compile Include="GrowthFlare.cs" />
+    <Compile Include="GunTransform.cs" />
+    <Compile Include="HandleAbilitySelectUI.cs" />
+    <Compile Include="HashMap_int.cs" />
+    <Compile Include="HashMap_short.cs" />
+    <Compile Include="HeldMagnetParticle.cs" />
+    <Compile Include="HideIfLastLevel.cs" />
+    <Compile Include="HideSteamInfo.cs" />
+    <Compile Include="Hitbox.cs" />
+    <Compile Include="HitboxAnticipation.cs" />
+    <Compile Include="HitboxCombo.cs" />
+    <Compile Include="HookshotInstant.cs" />
+    <Compile Include="Host.cs" />
+    <Compile Include="IAbilityComponent.cs" />
+    <Compile Include="IAbilitySelectList.cs" />
+    <Compile Include="ICollisionCallback.cs" />
+    <Compile Include="IdPair.cs" />
+    <Compile Include="IGrenadeDetonation.cs" />
+    <Compile Include="IGun.cs" />
+    <Compile Include="IMenuItem.cs" />
+    <Compile Include="InputPacket.cs" />
+    <Compile Include="InputPacketQuad.cs" />
+    <Compile Include="InputPacketUpdate.cs" />
+    <Compile Include="InputSystemExtensions.cs" />
+    <Compile Include="InputUpdater.cs" />
+    <Compile Include="InstantAbility.cs" />
+    <Compile Include="Interpolation.cs" />
+    <Compile Include="InterruptableAudio.cs" />
+    <Compile Include="Invisibility.cs" />
+    <Compile Include="InviteFriendsButton.cs" />
+    <Compile Include="IPhysicsCollider.cs" />
+    <Compile Include="IPlaceObject.cs" />
+    <Compile Include="IPlatformAttachable.cs" />
+    <Compile Include="IPlayerIdHolder.cs" />
+    <Compile Include="IShape.cs" />
+    <Compile Include="ISpell.cs" />
+    <Compile Include="Item.cs" />
+    <Compile Include="Katana.cs" />
+    <Compile Include="KeepInCameraCorner.cs" />
+    <Compile Include="KeyBindButton.cs" />
+    <Compile Include="KeyFrameF.cs" />
+    <Compile Include="KillZone.cs" />
+    <Compile Include="Language.cs" />
+    <Compile Include="LanguageMenu.cs" />
+    <Compile Include="LerpToPos.cs" />
+    <Compile Include="LevelType.cs" />
+    <Compile Include="LoadLevel.cs" />
+    <Compile Include="LoadReplayOnCommandLine.cs" />
+    <Compile Include="LobbyInit.cs" />
+    <Compile Include="LobbyReadyPacket.cs" />
+    <Compile Include="LobbyStateUpdate.cs" />
+    <Compile Include="LocalizationTable.cs" />
+    <Compile Include="LocalizedText.cs" />
+    <Compile Include="MachoAttack.cs" />
+    <Compile Include="MachoClap.cs" />
+    <Compile Include="Machoman.cs" />
+    <Compile Include="MachoState.cs" />
+    <Compile Include="MachoThrow2.cs" />
+    <Compile Include="MagnetGun.cs" />
+    <Compile Include="MagnetPullParticle.cs" />
+    <Compile Include="MainMenu.cs" />
+    <Compile Include="ManualPlayerController.cs" />
+    <Compile Include="MenuAbilitySelector.cs" />
+    <Compile Include="MenuControls.cs" />
+    <Compile Include="MenuInputHandler.cs" />
+    <Compile Include="MeteorSmash.cs" />
+    <Compile Include="MeteorSmear.cs" />
+    <Compile Include="MidGameAbilitySelect.cs" />
+    <Compile Include="Mine.cs" />
+    <Compile Include="Missile.cs" />
+    <Compile Include="ModeSelector.cs" />
+    <Compile Include="MonoUpdatable.cs" />
+    <Compile Include="MotionBlur.cs" />
+    <Compile Include="MotionBlurCamera.cs" />
+    <Compile Include="MultiButton.cs" />
+    <Compile Include="MultiEventSystem.cs" />
+    <Compile Include="NamedSprite.cs" />
+    <Compile Include="NamedSpriteList.cs" />
+    <Compile Include="NetworkTools.cs" />
+    <Compile Include="NullAbility.cs" />
+    <Compile Include="NullifyParentRotation.cs" />
+    <Compile Include="OptionsButton.cs" />
+    <Compile Include="Orb.cs" />
+    <Compile Include="OrbAnimation.cs" />
+    <Compile Include="OrbitItems.cs" />
+    <Compile Include="ParallaxLayer.cs" />
+    <Compile Include="ParticleCamera.cs" />
+    <Compile Include="PhysicsBody.cs" />
+    <Compile Include="PhysicsBodyList.cs" />
+    <Compile Include="PhysicsParent.cs" />
+    <Compile Include="PhysicsTester.cs" />
+    <Compile Include="PhysTools.cs" />
+    <Compile Include="PlaceRocketEngine.cs" />
+    <Compile Include="PlaceSparkNode.cs" />
+    <Compile Include="PlantObjectOnPlatform.cs" />
+    <Compile Include="PlatformSlimeTrailCamera.cs" />
+    <Compile Include="PlatformTransform.cs" />
+    <Compile Include="PlatformType.cs" />
+    <Compile Include="PlayAnimation.cs" />
+    <Compile Include="PlayButton.cs" />
+    <Compile Include="Player.cs" />
+    <Compile Include="PlayerAverageCamera.cs" />
+    <Compile Include="PlayerBody.cs" />
+    <Compile Include="PlayerCollision.cs" />
+    <Compile Include="PlayerColor.cs" />
+    <Compile Include="PlayerColors.cs" />
+    <Compile Include="PlayerHandler.cs" />
+    <Compile Include="PlayerInfo.cs" />
+    <Compile Include="PlayerInit.cs" />
+    <Compile Include="PlayerPhysics.cs" />
+    <Compile Include="PlayerSorter.cs" />
+    <Compile Include="PlayerStateMeter.cs" />
+    <Compile Include="PlaySound.cs" />
+    <Compile Include="POCHandler.cs" />
+    <Compile Include="portalIndicatorParticle.cs" />
+    <Compile Include="PostEffectScript.cs" />
+    <Compile Include="printText.cs" />
+    <Compile Include="Projectile.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="PSVInvisible.cs" />
+    <Compile Include="PunchInputBuffer.cs" />
+    <Compile Include="PunchState.cs" />
+    <Compile Include="QuantumTunnel.cs" />
+    <Compile Include="QuickSpell.cs" />
+    <Compile Include="RandomAbility.cs" />
+    <Compile Include="Raycast.cs" />
+    <Compile Include="RaycastComparer.cs" />
+    <Compile Include="RaycastInformation.cs" />
+    <Compile Include="ReadyButton.cs" />
+    <Compile Include="RectangleF.cs" />
+    <Compile Include="reflectiveCamera.cs" />
+    <Compile Include="ResizablePlatform.cs" />
+    <Compile Include="ResolutionSelector.cs" />
+    <Compile Include="Revive.cs" />
+    <Compile Include="ReviveEffect.cs" />
+    <Compile Include="ReviveParticle.cs" />
+    <Compile Include="RevivePositionIndicator.cs" />
+    <Compile Include="ReviveStatus.cs" />
+    <Compile Include="RingBuffer.cs" />
+    <Compile Include="RingBufferSimple.cs" />
+    <Compile Include="RocketEngine.cs" />
+    <Compile Include="Roll.cs" />
+    <Compile Include="Rope.cs" />
+    <Compile Include="RopeAttachment.cs" />
+    <Compile Include="RopeBody.cs" />
+    <Compile Include="RopeBodyList.cs" />
+    <Compile Include="RopeHook.cs" />
+    <Compile Include="RopeMesh.cs" />
+    <Compile Include="RoundedRect.cs" />
+    <Compile Include="RoutineQueue.cs" />
+    <Compile Include="Rumble.cs" />
+    <Compile Include="ScaleBasedOnCameraWidth.cs" />
+    <Compile Include="ScaleBGBasedOnScreenRes.cs" />
+    <Compile Include="ScaleChanger.cs" />
+    <Compile Include="ScaleParticleShape.cs" />
+    <Compile Include="SceneBoundArrowController.cs" />
+    <Compile Include="SceneBounds.cs" />
+    <Compile Include="SelectAbility.cs" />
+    <Compile Include="SelectableMonoBehaviour.cs" />
+    <Compile Include="SelectColor.cs" />
+    <Compile Include="SelectionBorder.cs" />
+    <Compile Include="SelectionState.cs" />
+    <Compile Include="SelectYourAbilities.cs" />
+    <Compile Include="SessionWinner.cs" />
+    <Compile Include="SetFontSizeBasedOnParent.cs" />
+    <Compile Include="Settings.cs" />
+    <Compile Include="SettingSelector.cs" />
+    <Compile Include="SettingsInitializer.cs" />
+    <Compile Include="ShakableCamera.cs" />
+    <Compile Include="ShakablePlatform.cs" />
+    <Compile Include="Shake.cs" />
+    <Compile Include="Shape.cs" />
+    <Compile Include="Shockwave.cs" />
+    <Compile Include="ShootDuplicator.cs" />
+    <Compile Include="ShootProjectile.cs" />
+    <Compile Include="ShootQuantum.cs" />
+    <Compile Include="ShootScaleChange.cs" />
+    <Compile Include="ShowTextIfLobbyEmpty.cs" />
+    <Compile Include="SimpleLobbyReady.cs" />
+    <Compile Include="SimpleSparkNode.cs" />
+    <Compile Include="SimpleSpriteAnimator.cs" />
+    <Compile Include="SlimeController.cs" />
+    <Compile Include="SlimeTrailCamera.cs" />
+    <Compile Include="SlimeTrailHandler.cs" />
+    <Compile Include="SmokeGrenadeExplode2.cs" />
+    <Compile Include="Song.cs" />
+    <Compile Include="Sound.cs" />
+    <Compile Include="SparkShot.cs" />
+    <Compile Include="SpawnEffectOnCol.cs" />
+    <Compile Include="SpawnWaterRing.cs" />
+    <Compile Include="SpeedContainer.cs" />
+    <Compile Include="Spike.cs" />
+    <Compile Include="SpikeAttack.cs" />
+    <Compile Include="SpriteAnimator.cs" />
+    <Compile Include="SpriteFrame.cs" />
+    <Compile Include="StartRequestPacket.cs" />
+    <Compile Include="State.cs" />
+    <Compile Include="SteamConnection.cs" />
+    <Compile Include="SteamFrame.cs" />
+    <Compile Include="SteamFrameButton.cs" />
+    <Compile Include="SteamManager.cs" />
+    <Compile Include="SteamSocket.cs" />
+    <Compile Include="StickyRoundedRectangle.cs" />
+    <Compile Include="StretchableLightning.cs" />
+    <Compile Include="TeamColor.cs" />
+    <Compile Include="TeamColors.cs" />
+    <Compile Include="TeamSelector.cs" />
+    <Compile Include="Teleport.cs" />
+    <Compile Include="TeleportedObjectEffect.cs" />
+    <Compile Include="TeleportIndicator.cs" />
+    <Compile Include="TEST_CompressedReplay.cs" />
+    <Compile Include="ThrowFireball.cs" />
+    <Compile Include="ThrowItem.cs" />
+    <Compile Include="ThrowItem2.cs" />
+    <Compile Include="TimedAck.cs" />
+    <Compile Include="TimedInputPacket.cs" />
+    <Compile Include="TimeStop.cs" />
+    <Compile Include="Tools.cs" />
+    <Compile Include="TopMenu_online.cs" />
+    <Compile Include="TutorialArrow.cs" />
+    <Compile Include="TutorialArrowPickup.cs" />
+    <Compile Include="TutorialGameHandler.cs" />
+    <Compile Include="TutorialTargetDummy.cs" />
+    <Compile Include="UIAck.cs" />
+    <Compile Include="UICommunicationPacket.cs" />
+    <Compile Include="UIPacketType.cs" />
+    <Compile Include="UIPingType.cs" />
+    <Compile Include="UnitySourceGeneratedAssemblyMonoScriptTypes_v1.cs" />
+    <Compile Include="UnstableProjectile.cs" />
+    <Compile Include="Updater.cs" />
+    <Compile Include="UseOrb.cs" />
+    <Compile Include="VAnimation.cs" />
+    <Compile Include="VaryScaleWithWorldPos.cs" />
+    <Compile Include="VarySlimeTrailOnLand.cs" />
+    <Compile Include="Vec2.cs" />
+    <Compile Include="Vec2Pair.cs" />
+    <Compile Include="Vec4.cs" />
+    <Compile Include="VectorFieldPlatform.cs" />
+    <Compile Include="VelocityFrame.cs" />
+    <Compile Include="vibrate.cs" />
+    <Compile Include="VideoHandler.cs" />
+    <Compile Include="WaterWaves.cs" />
+    <Compile Include="WinnerDecider.cs" />
+    <Compile Include="WinnerTriangleCanvas.cs" />
+    <Compile Include="WobbleAnimation.cs" />
+    <Compile Include="WriteScaleToShader.cs" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
